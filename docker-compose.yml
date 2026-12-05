@@ -42,7 +42,7 @@ services:
       - SCREEN_HEIGHT=800
       - SCREEN_DEPTH=24
       - BACKEND_URL=http://falah-backend:8000
-      - VNC_PASSWORD=${VNC_PASSWORD:-falah123}
+      - VNC_PASSWORD=${VNC_PASSWORD:?Set VNC_PASSWORD in .env}
     ports:
       - "${NOVNC_PORT:-6080}:6080"
       - "${VNC_PORT:-5900}:5900"
