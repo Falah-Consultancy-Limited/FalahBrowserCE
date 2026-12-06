@@ -28,10 +28,8 @@ Falah is dedicated to the Ummah. We believe in **Data Sovereignty as a fundament
 
 Experience the Falah Browser ecosystem immediately:
 
-- **Live API Docs**: http://192.168.0.17:4080/v1/docs  
-- **Demo Access (Ummah ID)**:  
-  - ID: `falah-tester-001@falah-os.com`  
-  - Passkey: `salam-falah-2026`  
+- **Demo access**: request a time-limited demo account at the contact on [falahos.my](https://falahos.my). Credentials are never published in this repository.
+- **API reference**: see [`backend/api-contract.md`](backend/api-contract.md).
 - **Official Manual**: [`docs/user-manual.md`](docs/user-manual.md)  
 - **Download**: v1.0.1 Releases ([GitHub Releases](https://github.com/Falah-Consultancy-Limited/FalahBrowserCE/releases))
 
